@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Plant Mood Tracker</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="container" role="region" aria-label="Plant Mood Tracker">
+    <h1>Plant Mood Tracker</h1>
+
+    <section class="controls">
+      <input type="text" id="plantName" placeholder="Add plant" aria-label="Plant name">
+      <button onclick="addPlant()" aria-label="Add plant to tracker">Add</button>
+    </section>
+
+    <section class="controls">
+      <select id="plantSelector" onchange="loadPlant()" aria-label="Select plant"></select>
+      <button onclick="clearHistory()" aria-label="Clear mood history">Clear History</button>
+      <button onclick="deletePlant()" aria-label="Delete plant">Delete Plant</button>
+    </section>
+
+    <section class="controls">
+      <input type="text" id="labelName" placeholder="Label name" aria-label="Label name">
+      <button onclick="addLabel()" aria-label="Add custom label">Add Label</button>
+    </section>
+
+    <section class="label-buttons" role="group" aria-label="Mood label buttons" id="labelButtons"></section>
+
+    <section class="log" id="moodLog" aria-live="polite"></section>
+
+    <section class="label-list" id="labelList" aria-label="Custom label list"></section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
+

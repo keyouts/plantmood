@@ -1,0 +1,118 @@
+  body {
+      font-family: 'Courier New', monospace;
+      background: #fff;
+      color: #000;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      width: 400px;
+      margin: auto;
+      border: 4px solid black;
+      padding: 20px;
+      box-shadow: 10px 10px 0 black;
+      text-align: center;
+    }
+
+    h1 {
+      text-transform: uppercase;
+      font-size: 1.5rem;
+      border-bottom: 4px solid black;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+
+    .controls {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    input, select, button {
+      padding: 10px;
+      font-weight: bold;
+      border: 3px solid black;
+      box-shadow: 4px 4px 0 black;
+      background: white;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.1s ease;
+    }
+
+    button:hover {
+      background: black;
+      color: white;
+    }
+
+    button:active {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0 black;
+    }
+
+    .label-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .label-btn {
+      padding: 10px;
+      font-weight: bold;
+      border: 3px solid black;
+      box-shadow: 4px 4px 0 black;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.1s ease;
+      min-width: 100px;
+      background: white;
+      color: black;
+    }
+
+    .log {
+      text-align: left;
+      border-top: 2px dashed black;
+      padding-top: 10px;
+    }
+
+    .log-entry {
+      border: 2px solid black;
+      padding: 5px;
+      margin-bottom: 5px;
+      box-shadow: 2px 2px 0 black;
+      background: white;
+    }
+
+    .label-list {
+      margin-top: 10px;
+      text-align: left;
+    }
+
+    .label-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 2px solid black;
+      padding: 5px;
+      margin-bottom: 5px;
+      box-shadow: 2px 2px 0 black;
+      background: white;
+    }
+
+    .delete-btn {
+      background: white;
+      border: 2px solid black;
+      padding: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 2px 2px 0 black;
+    }
+
+    .delete-btn:hover {
+      background: black;
+      color: white;
+    }
